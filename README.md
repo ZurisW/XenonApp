@@ -8,7 +8,8 @@ Screeny z aplikacji:
 
 Ekran główny aplikacji (dwie wersje):\
 <img width="368" height="797" alt="obraz" src="https://github.com/user-attachments/assets/ade44820-8bcc-455e-9175-9049a1a0aca8" />
-<img width="368" height="797" alt="obraz" src="https://github.com/user-attachments/assets/61fbb640-923f-41a4-a9da-f372560f46f0" />
+<img width="368" height="797" alt="obraz" src="https://github.com/user-attachments/assets/0fd44ad3-7bdc-4cb6-bdad-9ff5bddaa25b" />
+
 
 
 Ekran bocznego menu:\
