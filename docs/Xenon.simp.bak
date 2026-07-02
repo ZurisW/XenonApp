@@ -1,0 +1,634 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="13.80" multi-file="no" uid="simpe8fd46ba76554a78abcb7b568c199201">
+  <meta>
+    <name>Xenon</name>
+    <authors>N D</authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="frame" type="Frame" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="system-boundary" type="System Boundary" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="actor" type="Actor" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="use-case" type="Use Case" />
+        <value>1</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="group" type="Group" />
+        <value>528</value>
+      </counter>
+      <counter>
+        <item-type type-id="frame" type="Frame" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="system-boundary" type="System Boundary" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="actor" type="Actor" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="use-case" type="Use Case" />
+        <value>17</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>11</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>21</value>
+      </counter>
+      <counter>
+        <item-type type-id="extend" type="Entend" />
+        <value>7</value>
+      </counter>
+      <counter>
+        <item-type type-id="generalization" type="Generalization" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="include" type="Include" />
+        <value>2</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlUseCaseDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields />
+  </counters>
+  <alias-groups />
+  <management uid="md-c7335c5b7fa7410d8132036a0c0a2748" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name>N</first-name>
+        <last-name>D</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-d4981ba2f67645019635a51ec5d22564" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types />
+    </custom-types>
+  </types>
+  <items>
+    <item id="1f8c0e1b8e8c4239b8e1d5b4fdbc7e5f" cid="PROP003" type="property" owner="b8d85905c3704e428bd060eccf7ca59f" creator="" creation-date="11/20/2022 19:47:30" visibility="private" />
+    <item id="50952b19683a4366a0eeeeda86167e43" cid="PROP004" type="property" owner="b8d85905c3704e428bd060eccf7ca59f" creator="" creation-date="11/20/2022 19:47:30" visibility="private" />
+    <item id="d2ea9839776a4a6cad08441ac97a5e79" cid="PROP013" type="property" owner="14576c87c90643cf9d2708dc0564400f" creator="" creation-date="11/20/2022 19:48:06" visibility="private" />
+    <item id="0158d03a8a9d477587ff597d3a61c2f4" cid="PROP007" type="property" owner="172e68b7e52741d6ada0ed29426d56eb" creator="" creation-date="11/20/2022 19:47:58" visibility="private" />
+    <item id="b5194dc4cfb245ddb316dd1ffc28a909" cid="PROP018" type="property" owner="be7d43a37f02432ea38cbdabf91eac5d" creator="" creation-date="11/20/2022 20:13:06" visibility="private" />
+    <item id="ce640ff8e8df4cd58776b7b67cf455e7" cid="PROP005" type="property" owner="a83a61f936194d5da488a417cef1521b" creator="" creation-date="11/20/2022 19:47:35" visibility="private" />
+    <item id="8e07d93b5135436aa4c2a0a926c0829f" cid="PROP020" type="property" owner="f0a596259b1548b2a72c7653f146ac41" creator="" creation-date="11/20/2022 20:13:10" visibility="private" />
+    <item id="a90144b5e27349b98dfbb0211c1099fc" cid="PROP014" type="property" owner="14576c87c90643cf9d2708dc0564400f" creator="" creation-date="11/20/2022 19:48:06" visibility="private" />
+    <item id="e363a71ba0fc4748b7b3bab42f5221a5" cid="PROP017" type="property" owner="be7d43a37f02432ea38cbdabf91eac5d" creator="" creation-date="11/20/2022 20:13:06" visibility="private" />
+    <item id="ecf5972bfc22490ab8b8adfee2f42d68" cid="PROP011" type="property" owner="07b65f6716484a59b617105554c7d720" creator="" creation-date="11/20/2022 19:48:04" visibility="private" />
+    <item id="4eecbd06324c4117950f1a8e5bcf8f9c" cid="PROP008" type="property" owner="172e68b7e52741d6ada0ed29426d56eb" creator="" creation-date="11/20/2022 19:47:58" visibility="private" />
+    <item id="fbe13d2742c24c45835d44f5b3370e39" cid="PROP002" type="property" owner="3e0f0b05572e4cceb886f674972d701d" creator="" creation-date="11/20/2022 19:47:23" visibility="private" />
+    <item id="a519c9ab0f584b8e9cfcf46254677df1" cid="PROP009" type="property" owner="2bbd5663dd6945618a8bca05bcaaff25" creator="" creation-date="11/20/2022 19:48:01" visibility="private" />
+    <item id="b3d680576bed464b85ec22fa0322aa56" cid="PROP019" type="property" owner="f0a596259b1548b2a72c7653f146ac41" creator="" creation-date="11/20/2022 20:13:10" visibility="private" />
+    <item id="f239db83a06c41599217f236b18d63cb" cid="PROP015" type="property" owner="29916cc464104050b480e118be798fed" creator="" creation-date="11/20/2022 19:48:14" visibility="private" />
+    <item id="1596639cf07f47a1b3737adac3057adf" cid="PROP016" type="property" owner="29916cc464104050b480e118be798fed" creator="" creation-date="11/20/2022 19:48:14" visibility="private" />
+    <item id="c735234fe8764534b1eb8721f9f36561" cid="PROP001" type="property" owner="3e0f0b05572e4cceb886f674972d701d" creator="" creation-date="11/20/2022 19:47:23" visibility="private" />
+    <item id="37868c269d834475a6982a5199300f28" cid="PROP006" type="property" owner="a83a61f936194d5da488a417cef1521b" creator="" creation-date="11/20/2022 19:47:35" visibility="private" />
+    <item id="3a429018180d4fb0aa2685ff18c09409" cid="PROP010" type="property" owner="2bbd5663dd6945618a8bca05bcaaff25" creator="" creation-date="11/20/2022 19:48:01" visibility="private" />
+    <item id="09732a6611784ea68136459b66e4f75f" cid="PROP012" type="property" owner="07b65f6716484a59b617105554c7d720" creator="" creation-date="11/20/2022 19:48:04" visibility="private" />
+  </items>
+  <models>
+    <model id="p567550eb425346309b12b5d9bb1051b8_296825515" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author>N D</author>
+        </authors>
+        <description />
+        <creation-date>11/20/2022 18:59:23</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-usecase" id="p0a78f8ef194b422a9269986cc5365233_905344739" name="UseCaseDiagram1" order-index="1" uid="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author>N D</author>
+          </authors>
+          <description />
+          <creation-date>11/20/2022 18:59:23</creation-date>
+          <change-date>11/20/2022 20:14:53</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="14576c87c90643cf9d2708dc0564400f" cid="REL007" type="relationship" creator="" creation-date="11/20/2022 19:48:06" to="di7cb7b2e7b9d3427f8c2c86ddf0447eb34301" visibility="package">
+            <owned-items />
+            <relation from="a69ad89637c84322958560cd19955fe2" to="di7cb7b2e7b9d3427f8c2c86ddf0447eb34301" derived="false">
+              <start-role id="umlar-817d417d-ff43-492e-9f55-328b57a27c4a" name="" navigability="" association-type="association" visibility="private" property-ref="d2ea9839776a4a6cad08441ac97a5e79" />
+              <end-role id="umlar-aa0e4638-151f-4a0e-8da2-137b4831e06d" name="" navigability="" association-type="association" visibility="private" property-ref="a90144b5e27349b98dfbb0211c1099fc" />
+            </relation>
+          </item>
+          <item id="ee7724a583ed4a60aaffcc83ac606838" cid="INC001" type="include" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 20:10:13" from="di19fa8b0d745a4aa58b3cd57ebbb18d679162" to="di3672bdde1ee24225876287fcec3e35747679" visibility="package">
+            <stereotypes>
+              <stereotype name="include" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="ee7724a583ed4a60aaffcc83ac606838_include_c" type="include" ref="" />
+            </stereotype-instances>
+          </item>
+          <item id="dib64cf42c163c4cbe990e70afe05a39324283" cid="UC005" type="use-case" name="Hotele" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="9284605e345344fda1e9709234589732" cid="EX006" type="extend" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 20:14:53" from="di26b0afb31a7246fd895b6f5d9bf973ca5103" to="dia6ca1fc2d2aa47c19210bedfc8e23d203234" visibility="package">
+            <stereotypes>
+              <stereotype name="extend" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="9284605e345344fda1e9709234589732_extend_c" type="extend" ref="" />
+            </stereotype-instances>
+            <extend extension-point="" condition="" />
+          </item>
+          <item id="37793219b8de4096ac3517672f98aa2a" cid="EX005" type="extend" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 20:12:25" from="dib40c954159884cc993b34405a99010e59126" to="dib64cf42c163c4cbe990e70afe05a39324283" visibility="package">
+            <stereotypes>
+              <stereotype name="extend" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="37793219b8de4096ac3517672f98aa2a_extend_c" type="extend" ref="" />
+            </stereotype-instances>
+            <extend extension-point="" condition="" />
+          </item>
+          <item id="60b922a4e2704ce38ef3c1d5d36eaf58" cid="AC001" type="actor" name="Guest" creator="" creation-date="11/20/2022 19:35:07" />
+          <item id="did1dab4e269e74d26af96b344aec0ab0f7288" cid="UC011" type="use-case" name="Sortowanie" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="be7d43a37f02432ea38cbdabf91eac5d" cid="REL009" type="relationship" creator="" creation-date="11/20/2022 20:13:06" from="dacb5535b2c74dcb8872361b7793f76f" to="di19fa8b0d745a4aa58b3cd57ebbb18d679162" visibility="package">
+            <owned-items />
+            <relation from="dacb5535b2c74dcb8872361b7793f76f" to="di19fa8b0d745a4aa58b3cd57ebbb18d679162" derived="false">
+              <start-role id="umlar-5e3e71ce-e622-46ad-9ce4-c7240daff190" name="" navigability="" association-type="association" visibility="private" property-ref="e363a71ba0fc4748b7b3bab42f5221a5" />
+              <end-role id="umlar-afd69dc2-7b4b-490e-99a7-10c836b53646" name="" navigability="" association-type="association" visibility="private" property-ref="b5194dc4cfb245ddb316dd1ffc28a909" />
+            </relation>
+          </item>
+          <item id="di646d2905d42b4518acefec31967aaf382936" cid="UC002" type="use-case" name="Logowanie" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="di8e4fe1f421ff48c29620da60faad46561986" cid="UC004" type="use-case" name="Loty" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="2bbd5663dd6945618a8bca05bcaaff25" cid="REL005" type="relationship" creator="" creation-date="11/20/2022 19:48:01" from="a69ad89637c84322958560cd19955fe2" to="dib64cf42c163c4cbe990e70afe05a39324283" visibility="package">
+            <owned-items />
+            <relation from="a69ad89637c84322958560cd19955fe2" to="dib64cf42c163c4cbe990e70afe05a39324283" derived="false">
+              <start-role id="umlar-7e3d6559-6c22-4cec-82bc-72818407807c" name="" navigability="" association-type="association" visibility="private" property-ref="a519c9ab0f584b8e9cfcf46254677df1" />
+              <end-role id="umlar-08050690-52d5-4f24-8dd0-1b9a466f4ba8" name="" navigability="" association-type="association" visibility="private" property-ref="3a429018180d4fb0aa2685ff18c09409" />
+            </relation>
+          </item>
+          <item id="15c7c249608a4111aa24fa4180c9508e" cid="SYS001" type="system-boundary" creator="" creation-date="11/20/2022 19:34:32">
+            <owned-items />
+          </item>
+          <item id="f0a596259b1548b2a72c7653f146ac41" cid="REL010" type="relationship" creator="" creation-date="11/20/2022 20:13:10" from="dacb5535b2c74dcb8872361b7793f76f" to="die30fe2cff2b849778312bf30d71a629f7572" visibility="package">
+            <owned-items />
+            <relation from="dacb5535b2c74dcb8872361b7793f76f" to="die30fe2cff2b849778312bf30d71a629f7572" derived="false">
+              <start-role id="umlar-c7407067-847f-453c-9d7f-e70cea0dd0b2" name="" navigability="" association-type="association" visibility="private" property-ref="b3d680576bed464b85ec22fa0322aa56" />
+              <end-role id="umlar-2fa87929-355d-4e6d-89a6-73ac4b9821c9" name="" navigability="" association-type="association" visibility="private" property-ref="8e07d93b5135436aa4c2a0a926c0829f" />
+            </relation>
+          </item>
+          <item id="di2bee289f6a6f447b8fdb926511af5a6d6005" cid="UC012" type="use-case" name="Hotele" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="f11542c541c24c1b8882d2f01f2f5579" cid="GNR001" type="generalization" creator="" creation-date="11/20/2022 19:57:44" from="a69ad89637c84322958560cd19955fe2" to="60b922a4e2704ce38ef3c1d5d36eaf58" visibility="package" />
+          <item id="di3672bdde1ee24225876287fcec3e35747679" cid="UC003" type="use-case" name="Odzyskiwanie hasła" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="di7cb7b2e7b9d3427f8c2c86ddf0447eb34301" cid="UC007" type="use-case" name="Bilety" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="7b56ae5b61e847f894c1ea2cb8df4c9c" cid="EX004" type="extend" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 20:04:46" from="did1dab4e269e74d26af96b344aec0ab0f7288" to="dib64cf42c163c4cbe990e70afe05a39324283" visibility="package">
+            <stereotypes>
+              <stereotype name="extend" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="7b56ae5b61e847f894c1ea2cb8df4c9c_extend_c" type="extend" ref="" />
+            </stereotype-instances>
+            <extend extension-point="" condition="" />
+          </item>
+          <item id="07b65f6716484a59b617105554c7d720" cid="REL006" type="relationship" creator="" creation-date="11/20/2022 19:48:04" from="a69ad89637c84322958560cd19955fe2" to="didb712fa5e7d440a8813d8b023d0e3da76295" visibility="package">
+            <owned-items />
+            <relation from="a69ad89637c84322958560cd19955fe2" to="didb712fa5e7d440a8813d8b023d0e3da76295" derived="false">
+              <start-role id="umlar-82910482-a1d7-456a-8c00-5e02a6045573" name="" navigability="" association-type="association" visibility="private" property-ref="ecf5972bfc22490ab8b8adfee2f42d68" />
+              <end-role id="umlar-68a91702-0704-4600-9ee3-b2760dd509b6" name="" navigability="" association-type="association" visibility="private" property-ref="09732a6611784ea68136459b66e4f75f" />
+            </relation>
+          </item>
+          <item id="die30fe2cff2b849778312bf30d71a629f7572" cid="UC015" type="use-case" name="Zarządzanie systemem" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="difb3fb7fc04504d12a90688c760913df16375" cid="UC010" type="use-case" name="Rezerwacja lotów" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="c5e888a56bbc4c7f9d96ddb98246e7b5" cid="UC001" type="use-case" name="Rejestracja" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="3e0f0b05572e4cceb886f674972d701d" cid="REL001" type="relationship" creator="" creation-date="11/20/2022 19:47:23" from="60b922a4e2704ce38ef3c1d5d36eaf58" to="c5e888a56bbc4c7f9d96ddb98246e7b5" visibility="package">
+            <owned-items />
+            <relation from="60b922a4e2704ce38ef3c1d5d36eaf58" to="c5e888a56bbc4c7f9d96ddb98246e7b5" derived="false">
+              <start-role id="umlar-ee41ad52-31aa-4780-94e3-ff02dd815c05" name="" navigability="" association-type="association" visibility="private" property-ref="c735234fe8764534b1eb8721f9f36561" />
+              <end-role id="umlar-a4f06720-59d0-4310-a3d1-dc23abfc2734" name="" navigability="" association-type="association" visibility="private" property-ref="fbe13d2742c24c45835d44f5b3370e39" />
+            </relation>
+          </item>
+          <item id="di07d85ad1ab514392ae3d5264e25a429f5122" cid="UC009" type="use-case" name="Ostrzeżenie przed terminem lotu" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="di19fa8b0d745a4aa58b3cd57ebbb18d679162" cid="UC013" type="use-case" name="Zarządzanie użytkownikami" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="90de6d36c9844caa943fdf44ad5db30a" cid="GNR003" type="generalization" creator="" creation-date="11/20/2022 19:58:54" from="dacb5535b2c74dcb8872361b7793f76f" to="60b922a4e2704ce38ef3c1d5d36eaf58" visibility="package" />
+          <item id="dacb5535b2c74dcb8872361b7793f76f" cid="AC003" type="actor" name="Admin" creator="" creation-date="11/20/2022 19:49:03" visibility="undefined" />
+          <item id="di26b0afb31a7246fd895b6f5d9bf973ca5103" cid="UC016" type="use-case" name="Wylogowanie" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="dib40c954159884cc993b34405a99010e59126" cid="UC014" type="use-case" name="Rezerwacja hoteli" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="a69ad89637c84322958560cd19955fe2" cid="AC002" type="actor" name="User" creator="" creation-date="11/20/2022 19:35:10" />
+          <item id="b8d85905c3704e428bd060eccf7ca59f" cid="REL002" type="relationship" creator="" creation-date="11/20/2022 19:47:30" from="60b922a4e2704ce38ef3c1d5d36eaf58" to="di646d2905d42b4518acefec31967aaf382936" visibility="package">
+            <owned-items />
+            <relation from="60b922a4e2704ce38ef3c1d5d36eaf58" to="di646d2905d42b4518acefec31967aaf382936" derived="false">
+              <start-role id="umlar-183774c4-6ee6-491f-9161-b02774b522fe" name="" navigability="" association-type="association" visibility="private" property-ref="1f8c0e1b8e8c4239b8e1d5b4fdbc7e5f" />
+              <end-role id="umlar-23084121-e8ef-4e62-b4e6-94c0f42dc3de" name="" navigability="" association-type="association" visibility="private" property-ref="50952b19683a4366a0eeeeda86167e43" />
+            </relation>
+          </item>
+          <item id="84084f178aff486d9b2c427d49b75966" cid="EX001" type="extend" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:57:29" from="di07d85ad1ab514392ae3d5264e25a429f5122" to="di7cb7b2e7b9d3427f8c2c86ddf0447eb34301" visibility="package">
+            <stereotypes>
+              <stereotype name="extend" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="84084f178aff486d9b2c427d49b75966_extend_c" type="extend" ref="" />
+            </stereotype-instances>
+            <extend extension-point="" condition="" />
+          </item>
+          <item id="aea6015b171345e0b0be7c71124805d6" cid="EX003" type="extend" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 20:04:42" from="did1dab4e269e74d26af96b344aec0ab0f7288" to="di8e4fe1f421ff48c29620da60faad46561986" visibility="package">
+            <stereotypes>
+              <stereotype name="extend" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="aea6015b171345e0b0be7c71124805d6_extend_c" type="extend" ref="" />
+            </stereotype-instances>
+            <extend extension-point="" condition="" />
+          </item>
+          <item id="a83a61f936194d5da488a417cef1521b" cid="REL003" type="relationship" creator="" creation-date="11/20/2022 19:47:35" from="60b922a4e2704ce38ef3c1d5d36eaf58" to="di3672bdde1ee24225876287fcec3e35747679" visibility="package">
+            <owned-items />
+            <relation from="60b922a4e2704ce38ef3c1d5d36eaf58" to="di3672bdde1ee24225876287fcec3e35747679" derived="false">
+              <start-role id="umlar-c233362b-bfb0-4c80-a161-7622f9ece787" name="" navigability="" association-type="association" visibility="private" property-ref="ce640ff8e8df4cd58776b7b67cf455e7" />
+              <end-role id="umlar-bdf57438-71be-4707-a6fb-1d74040a7d10" name="" navigability="" association-type="association" visibility="private" property-ref="37868c269d834475a6982a5199300f28" />
+            </relation>
+          </item>
+          <item id="c830510bdce64ff684a746bb8326f1fe" cid="EX002" type="extend" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 20:00:26" from="difb3fb7fc04504d12a90688c760913df16375" to="di8e4fe1f421ff48c29620da60faad46561986" visibility="package">
+            <stereotypes>
+              <stereotype name="extend" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="c830510bdce64ff684a746bb8326f1fe_extend_c" type="extend" ref="" />
+            </stereotype-instances>
+            <extend extension-point="" condition="" />
+          </item>
+          <item id="dia6ca1fc2d2aa47c19210bedfc8e23d203234" cid="UC008" type="use-case" name="Ustawienia" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="29916cc464104050b480e118be798fed" cid="REL008" type="relationship" creator="" creation-date="11/20/2022 19:48:14" from="a69ad89637c84322958560cd19955fe2" to="dia6ca1fc2d2aa47c19210bedfc8e23d203234" visibility="package">
+            <owned-items />
+            <relation from="a69ad89637c84322958560cd19955fe2" to="dia6ca1fc2d2aa47c19210bedfc8e23d203234" derived="false">
+              <start-role id="umlar-acb55821-7353-42e3-a3df-02f04aa3fb20" name="" navigability="" association-type="association" visibility="private" property-ref="f239db83a06c41599217f236b18d63cb" />
+              <end-role id="umlar-4e25c782-a8fb-458b-a703-5bc5229dc972" name="" navigability="" association-type="association" visibility="private" property-ref="1596639cf07f47a1b3737adac3057adf" />
+            </relation>
+          </item>
+          <item id="didb712fa5e7d440a8813d8b023d0e3da76295" cid="UC006" type="use-case" name="Mapy Google" owner="15c7c249608a4111aa24fa4180c9508e" creator="" creation-date="11/20/2022 19:36:24" visibility="undefined">
+            <use-case>
+              <stakeholders />
+            </use-case>
+          </item>
+          <item id="172e68b7e52741d6ada0ed29426d56eb" cid="REL004" type="relationship" creator="" creation-date="11/20/2022 19:47:58" from="a69ad89637c84322958560cd19955fe2" to="di8e4fe1f421ff48c29620da60faad46561986" visibility="package">
+            <owned-items />
+            <relation from="a69ad89637c84322958560cd19955fe2" to="di8e4fe1f421ff48c29620da60faad46561986" derived="false">
+              <start-role id="umlar-77971dab-e49a-41db-8e2d-64f90927ab46" name="" navigability="" association-type="association" visibility="private" property-ref="0158d03a8a9d477587ff597d3a61c2f4" />
+              <end-role id="umlar-d4617841-63c8-4c82-864e-e8b2c18f26bb" name="" navigability="" association-type="association" visibility="private" property-ref="4eecbd06324c4117950f1a8e5bcf8f9c" />
+            </relation>
+          </item>
+        </abstract-items>
+        <layer id="b982ddf8d6114ad3946db22af47388b0" name="Default" visible="true" enabled="true" locked="false">
+          <item id="15c7c249608a4111aa24fa4180c9508e" iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:34:32" order-index="0" type="entity">
+            <layout ax="337" ay="-55" awidth="727" aheight="915" x="337" y="-55" width="727" height="915" expanded="337,-55,727,915" collapsed="0,0,0,0" rotation-center="-131,-200" />
+          </item>
+          <item id="60b922a4e2704ce38ef3c1d5d36eaf58" iid="75cd679021e541b8aa76f9be3d20d9be" creation-date="11/20/2022 19:35:07" order-index="1" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" auto-anchor="true" label-attached="false" ax="188" ay="65" awidth="50" aheight="100" x="188" y="65" width="50" height="120" />
+            <actor />
+          </item>
+          <item id="di646d2905d42b4518acefec31967aaf382936" iid="4da6ba0414454339a699f224e1a00cdd" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="374" ay="73" awidth="135" aheight="84" x="374" y="73" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="di3672bdde1ee24225876287fcec3e35747679" iid="6cd87056e1d944b5b69b04c083ce7111" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="374" ay="178" awidth="135" aheight="84" x="374" y="178" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="di8e4fe1f421ff48c29620da60faad46561986" iid="3d236d9ff0814ccf889bace0ea913297" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="374" ay="336" awidth="135" aheight="84" x="374" y="336" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="dib64cf42c163c4cbe990e70afe05a39324283" iid="6294eb591fa847f2945ff393f81dca5f" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="374" ay="436" awidth="135" aheight="84" x="374" y="436" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="didb712fa5e7d440a8813d8b023d0e3da76295" iid="92d2df493eae4786a21a73ea80c29c49" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="374" ay="536" awidth="135" aheight="84" x="374" y="536" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="di7cb7b2e7b9d3427f8c2c86ddf0447eb34301" iid="5700d75015dc40efa7cd0e05cdccdd92" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="374" ay="636" awidth="135" aheight="84" x="374" y="636" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="dia6ca1fc2d2aa47c19210bedfc8e23d203234" iid="4638e027faff45f0ae9c35862628bdaf" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="374" ay="736" awidth="135" aheight="84" x="374" y="736" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="di07d85ad1ab514392ae3d5264e25a429f5122" iid="5a353ccc06a7420fb14620d5ce611f5c" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="574" ay="636" awidth="135" aheight="84" x="574" y="636" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="c5e888a56bbc4c7f9d96ddb98246e7b5" iid="535de8cdb1534133b14c9953f20b7bee" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="374" ay="-32" awidth="135" aheight="84" x="374" y="-32" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="a69ad89637c84322958560cd19955fe2" iid="e15f12ae712640718dffc0ef8bd59b50" creation-date="11/20/2022 19:35:10" order-index="2" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" auto-anchor="true" label-attached="false" ax="188" ay="528" awidth="50" aheight="100" x="188" y="528" width="50" height="120" />
+            <actor />
+          </item>
+          <item id="3e0f0b05572e4cceb886f674972d701d" iid="824468f8d4b0442ba872cde18ed45791" creation-date="11/20/2022 19:47:23" order-index="4" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="238" y1="115" x2="374" y2="10" start-border-pos="0.375" end-border-pos="0.875" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="238" y="115" />
+                <point x="374" y="10" />
+              </points>
+            </layout>
+            <relation from="60b922a4e2704ce38ef3c1d5d36eaf58" from-iid="75cd679021e541b8aa76f9be3d20d9be" to="c5e888a56bbc4c7f9d96ddb98246e7b5" to-iid="535de8cdb1534133b14c9953f20b7bee" />
+          </item>
+          <item id="b8d85905c3704e428bd060eccf7ca59f" iid="5918a6d7b0c9473490c86b95d6dbf33d" creation-date="11/20/2022 19:47:30" order-index="5" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="238" y1="115" x2="374" y2="115" start-border-pos="0.375" end-border-pos="0.875" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="238" y="115" />
+                <point x="374" y="115" />
+              </points>
+            </layout>
+            <relation from="60b922a4e2704ce38ef3c1d5d36eaf58" from-iid="75cd679021e541b8aa76f9be3d20d9be" to="di646d2905d42b4518acefec31967aaf382936" to-iid="4da6ba0414454339a699f224e1a00cdd" />
+          </item>
+          <item id="a83a61f936194d5da488a417cef1521b" iid="ef3661195718418baafa6b85f20f780a" creation-date="11/20/2022 19:47:35" order-index="6" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="238" y1="115" x2="374" y2="220" start-border-pos="0.375" end-border-pos="0.875" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="238" y="115" />
+                <point x="374" y="220" />
+              </points>
+            </layout>
+            <relation from="60b922a4e2704ce38ef3c1d5d36eaf58" from-iid="75cd679021e541b8aa76f9be3d20d9be" to="di3672bdde1ee24225876287fcec3e35747679" to-iid="6cd87056e1d944b5b69b04c083ce7111" />
+          </item>
+          <item id="172e68b7e52741d6ada0ed29426d56eb" iid="282160de83904401beae3607da924181" creation-date="11/20/2022 19:47:58" order-index="7" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="238" y1="578" x2="374" y2="378" start-border-pos="0.375" end-border-pos="0.875" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="238" y="578" />
+                <point x="374" y="378" />
+              </points>
+            </layout>
+            <relation from="a69ad89637c84322958560cd19955fe2" from-iid="e15f12ae712640718dffc0ef8bd59b50" to="di8e4fe1f421ff48c29620da60faad46561986" to-iid="3d236d9ff0814ccf889bace0ea913297" />
+          </item>
+          <item id="2bbd5663dd6945618a8bca05bcaaff25" iid="c8ced10f274f4b18b5d8f834a22185f9" creation-date="11/20/2022 19:48:01" order-index="8" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="238" y1="578" x2="374" y2="478" start-border-pos="0.375" end-border-pos="0.875" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="238" y="578" />
+                <point x="374" y="478" />
+              </points>
+            </layout>
+            <relation from="a69ad89637c84322958560cd19955fe2" from-iid="e15f12ae712640718dffc0ef8bd59b50" to="dib64cf42c163c4cbe990e70afe05a39324283" to-iid="6294eb591fa847f2945ff393f81dca5f" />
+          </item>
+          <item id="07b65f6716484a59b617105554c7d720" iid="f6e21098b5a4498582b3a12f514dc3f6" creation-date="11/20/2022 19:48:04" order-index="9" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="238" y1="578" x2="374" y2="578" start-border-pos="0.375" end-border-pos="0.875" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="238" y="578" />
+                <point x="374" y="578" />
+              </points>
+            </layout>
+            <relation from="a69ad89637c84322958560cd19955fe2" from-iid="e15f12ae712640718dffc0ef8bd59b50" to="didb712fa5e7d440a8813d8b023d0e3da76295" to-iid="92d2df493eae4786a21a73ea80c29c49" />
+          </item>
+          <item id="14576c87c90643cf9d2708dc0564400f" iid="0b77c5d2f71349989a1e00aec661ca11" creation-date="11/20/2022 19:48:06" order-index="10" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="238" y1="578" x2="374" y2="678" start-border-pos="0.375" end-border-pos="0.875" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="238" y="578" />
+                <point x="374" y="678" />
+              </points>
+            </layout>
+            <relation to="di7cb7b2e7b9d3427f8c2c86ddf0447eb34301" to-iid="5700d75015dc40efa7cd0e05cdccdd92" />
+          </item>
+          <item id="29916cc464104050b480e118be798fed" iid="5d892bd6e40248c28c93116721a97e11" creation-date="11/20/2022 19:48:14" order-index="11" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="238" y1="578" x2="374" y2="778" start-border-pos="0.375" end-border-pos="0.875" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="238" y="578" />
+                <point x="374" y="778" />
+              </points>
+            </layout>
+            <relation from="a69ad89637c84322958560cd19955fe2" from-iid="e15f12ae712640718dffc0ef8bd59b50" to="dia6ca1fc2d2aa47c19210bedfc8e23d203234" to-iid="4638e027faff45f0ae9c35862628bdaf" />
+          </item>
+          <item id="dacb5535b2c74dcb8872361b7793f76f" iid="dd2a34851f57480194b14a88f5ba67b6" creation-date="11/20/2022 19:49:03" order-index="12" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" auto-anchor="true" label-attached="false" ax="1163" ay="65" awidth="50" aheight="100" x="1163" y="65" width="50" height="120" />
+            <actor />
+          </item>
+          <item id="difb3fb7fc04504d12a90688c760913df16375" iid="0a7b3738f0754a01831148f9f818227a" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="574" ay="262" awidth="135" aheight="84" x="574" y="262" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="84084f178aff486d9b2c427d49b75966" iid="5b85307af40b4105b577376cdbda5995" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:57:29" order-index="13" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="574" y1="678" x2="509" y2="678" start-border-pos="0.875" end-border-pos="0.375" start-local-pos="42" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="574" y="678" />
+                <point x="509" y="678" />
+              </points>
+            </layout>
+            <relation from="di07d85ad1ab514392ae3d5264e25a429f5122" from-iid="5a353ccc06a7420fb14620d5ce611f5c" to="di7cb7b2e7b9d3427f8c2c86ddf0447eb34301" to-iid="5700d75015dc40efa7cd0e05cdccdd92" />
+          </item>
+          <item id="f11542c541c24c1b8882d2f01f2f5579" iid="51441034a4c545df85a6b2d97a023d59" creation-date="11/20/2022 19:57:44" order-index="14" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="210" y1="528" x2="213" y2="165" start-border-pos="0.11" end-border-pos="0.625" start-local-pos="22" end-local-pos="25" name-position="0,20">
+              <points>
+                <point x="210" y="528" />
+                <point x="213" y="165" />
+              </points>
+            </layout>
+            <relation from="a69ad89637c84322958560cd19955fe2" from-iid="e15f12ae712640718dffc0ef8bd59b50" to="60b922a4e2704ce38ef3c1d5d36eaf58" to-iid="75cd679021e541b8aa76f9be3d20d9be" />
+          </item>
+          <item id="90de6d36c9844caa943fdf44ad5db30a" iid="218d1e19744841f38028cd031beb9107" creation-date="11/20/2022 19:58:54" order-index="15" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1188" y1="65" x2="213" y2="65" start-border-pos="0.125" end-border-pos="0.125" start-local-pos="25" end-local-pos="25" name-position="0,20">
+              <points>
+                <point x="1188" y="65" />
+                <point x="1188" y="-78" />
+                <point x="213" y="-77" />
+                <point x="213" y="65" />
+              </points>
+            </layout>
+            <relation from="dacb5535b2c74dcb8872361b7793f76f" from-iid="dd2a34851f57480194b14a88f5ba67b6" to="60b922a4e2704ce38ef3c1d5d36eaf58" to-iid="75cd679021e541b8aa76f9be3d20d9be" />
+          </item>
+          <item id="did1dab4e269e74d26af96b344aec0ab0f7288" iid="e76e060d262543e0960b2401b3743563" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="574" ay="377" awidth="135" aheight="84" x="574" y="377" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="c830510bdce64ff684a746bb8326f1fe" iid="e9fbfdab308e42ba9b338a44b5c1d0e4" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 20:00:26" order-index="16" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="574" y1="304" x2="509" y2="378" start-border-pos="0.875" end-border-pos="0.375" start-local-pos="42" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="574" y="304" />
+                <point x="509" y="378" />
+              </points>
+            </layout>
+            <relation from="difb3fb7fc04504d12a90688c760913df16375" from-iid="0a7b3738f0754a01831148f9f818227a" to="di8e4fe1f421ff48c29620da60faad46561986" to-iid="3d236d9ff0814ccf889bace0ea913297" />
+          </item>
+          <item id="aea6015b171345e0b0be7c71124805d6" iid="c5a145f22e3242e6a98b94f4336fe0c9" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 20:04:42" order-index="17" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="574" y1="419" x2="509" y2="378" start-border-pos="0.875" end-border-pos="0.375" start-local-pos="42" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="574" y="419" />
+                <point x="509" y="378" />
+              </points>
+            </layout>
+            <relation from="did1dab4e269e74d26af96b344aec0ab0f7288" from-iid="e76e060d262543e0960b2401b3743563" to="di8e4fe1f421ff48c29620da60faad46561986" to-iid="3d236d9ff0814ccf889bace0ea913297" />
+          </item>
+          <item id="di19fa8b0d745a4aa58b3cd57ebbb18d679162" iid="fe5f1dba28ad41e4b9cd67836c896861" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="839" ay="-11" awidth="135" aheight="84" x="839" y="-11" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="7b56ae5b61e847f894c1ea2cb8df4c9c" iid="df45eb1b527941ea921a354b819c998d" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 20:04:46" order-index="18" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="574" y1="419" x2="509" y2="478" start-border-pos="0.875" end-border-pos="0.375" start-local-pos="42" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="574" y="419" />
+                <point x="509" y="478" />
+              </points>
+            </layout>
+            <relation from="did1dab4e269e74d26af96b344aec0ab0f7288" from-iid="e76e060d262543e0960b2401b3743563" to="dib64cf42c163c4cbe990e70afe05a39324283" to-iid="6294eb591fa847f2945ff393f81dca5f" />
+          </item>
+          <item id="dib40c954159884cc993b34405a99010e59126" iid="91e2737160d64dbfb18b79c5584fb55f" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="574" ay="492" awidth="135" aheight="84" x="574" y="492" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="ee7724a583ed4a60aaffcc83ac606838" iid="7d14133b8d154d4eb66cab9a1da0bda2" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 20:10:13" order-index="19" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="839" y1="31" x2="509" y2="220" start-border-pos="0.875" end-border-pos="0.375" start-local-pos="42" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="839" y="31" />
+                <point x="509" y="220" />
+              </points>
+            </layout>
+            <relation from="di19fa8b0d745a4aa58b3cd57ebbb18d679162" from-iid="fe5f1dba28ad41e4b9cd67836c896861" to="di3672bdde1ee24225876287fcec3e35747679" to-iid="6cd87056e1d944b5b69b04c083ce7111" />
+          </item>
+          <item id="die30fe2cff2b849778312bf30d71a629f7572" iid="b9a3a543a739432886482bd9e60e7668" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="839" ay="117" awidth="135" aheight="84" x="839" y="117" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="di26b0afb31a7246fd895b6f5d9bf973ca5103" iid="89b8e6e7da5b46f1bb442a4cae27a036" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 19:36:24" order-index="3" type="entity">
+            <layout ax="574" ay="738" awidth="135" aheight="84" x="574" y="738" width="115" height="32" />
+            <use-case />
+          </item>
+          <item id="37793219b8de4096ac3517672f98aa2a" iid="f5721c4d9abb4cde8b215697d975832f" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 20:12:25" order-index="20" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="574" y1="534" x2="509" y2="478" start-border-pos="0.875" end-border-pos="0.375" start-local-pos="42" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="574" y="534" />
+                <point x="509" y="478" />
+              </points>
+            </layout>
+            <relation from="dib40c954159884cc993b34405a99010e59126" from-iid="91e2737160d64dbfb18b79c5584fb55f" to="dib64cf42c163c4cbe990e70afe05a39324283" to-iid="6294eb591fa847f2945ff393f81dca5f" />
+          </item>
+          <item id="be7d43a37f02432ea38cbdabf91eac5d" iid="c8dc3fb0cc3349f7b90dbb65fa898e41" creation-date="11/20/2022 20:13:06" order-index="21" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1163" y1="115" x2="974" y2="31" start-border-pos="0.875" end-border-pos="0.375" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="1163" y="115" />
+                <point x="974" y="31" />
+              </points>
+            </layout>
+            <relation from="dacb5535b2c74dcb8872361b7793f76f" from-iid="dd2a34851f57480194b14a88f5ba67b6" to="di19fa8b0d745a4aa58b3cd57ebbb18d679162" to-iid="fe5f1dba28ad41e4b9cd67836c896861" />
+          </item>
+          <item id="f0a596259b1548b2a72c7653f146ac41" iid="e5eb32484db14c93865014ff7966bdd2" creation-date="11/20/2022 20:13:10" order-index="22" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1163" y1="115" x2="974" y2="159" start-border-pos="0.875" end-border-pos="0.375" start-local-pos="50" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="1163" y="115" />
+                <point x="974" y="159" />
+              </points>
+            </layout>
+            <relation from="dacb5535b2c74dcb8872361b7793f76f" from-iid="dd2a34851f57480194b14a88f5ba67b6" to="die30fe2cff2b849778312bf30d71a629f7572" to-iid="b9a3a543a739432886482bd9e60e7668" />
+          </item>
+          <item id="9284605e345344fda1e9709234589732" iid="94b75f2e52394cf3ab1d9cd00fd348e7" container="15c7c249608a4111aa24fa4180c9508e" container-iid="272e0e80e4b2451eaf0a3ebb4a6c7422" creation-date="11/20/2022 20:14:53" order-index="23" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="574" y1="780" x2="509" y2="778" start-border-pos="0.875" end-border-pos="0.375" start-local-pos="42" end-local-pos="42" name-position="0,20">
+              <points>
+                <point x="574" y="780" />
+                <point x="509" y="778" />
+              </points>
+            </layout>
+            <relation from="di26b0afb31a7246fd895b6f5d9bf973ca5103" from-iid="89b8e6e7da5b46f1bb442a4cae27a036" to="dia6ca1fc2d2aa47c19210bedfc8e23d203234" to-iid="4638e027faff45f0ae9c35862628bdaf" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

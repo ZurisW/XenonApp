@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.myapplication.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/nav_flights"
+        android:name="com.example.myapplication.ui.flights.FlightsFragment"
+        android:label="Flights"
+        tools:layout="@layout/fragment_flight" />
+    <fragment
+        android:id="@+id/nav_hotels"
+        android:name="com.example.myapplication.ui.hotels.HotelsFragment"
+        android:label="@string/menu_hotels"
+        tools:layout="@layout/fragment_hotel" />
+    <fragment
+        android:id="@+id/nav_cars"
+        android:name="com.example.myapplication.ui.cars.CarsFragment"
+        android:label="@string/cars"
+        tools:layout="@layout/fragment_cars" />
+    <fragment
+        android:id="@+id/nav_maps"
+        android:name="com.example.myapplication.ui.maps.MapsFragment"
+        android:label="@string/menu_maps"
+        tools:layout="@layout/fragment_maps" />
+    <fragment
+        android:id="@+id/nav_login"
+        android:label="Login"
+        android:name="com.example.myapplication.ui.login.LoginFragment"
+        tools:layout="@layout/fragment_login" />
+    <fragment
+        android:id="@+id/nav_history"
+        android:label="History"
+        android:name="com.example.myapplication.ui.history.HistoryFragment"
+        tools:layout="@layout/fragment_history" />
+<!--    <fragment-->
+<!--        android:id="@+id/nav_logout"-->
+<!--        android:name="com.example.myapplication.ui.login.LogoutFragment"-->
+<!--        android:label="Logout"-->
+<!--        tools:layout="@layout/fragment_logout" />-->
+
+</navigation>

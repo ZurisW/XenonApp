@@ -1,0 +1,108 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/companyLogo"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_marginStart="4dp"
+            android:minWidth="110dp"
+            android:minHeight="110dp"
+            android:src="@drawable/airline_logo"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <TextView
+            android:id="@+id/flightDestinationTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Berlin"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/flightNameTextView"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.26"
+            app:layout_constraintStart_toEndOf="@+id/flightNameTextView"
+            app:layout_constraintTop_toTopOf="@+id/flightNameTextView" />
+
+        <TextView
+            android:id="@+id/flightNameTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Munchien"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@+id/companyLogo"
+            app:layout_constraintTop_toTopOf="@+id/companyLogo" />
+
+        <TextView
+            android:id="@+id/flightPriceTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="21dp"
+            android:text="Price: 173 €"
+            android:textSize="18sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/flightNameTextView"
+            app:layout_constraintTop_toBottomOf="@+id/flightNameTextView" />
+
+        <TextView
+            android:id="@+id/flightCompanyNameTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Norse Atlantic Airways"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="@+id/companyLogo"
+            app:layout_constraintStart_toStartOf="@+id/companyLogo"
+            app:layout_constraintTop_toBottomOf="@+id/companyLogo"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <TextView
+            android:id="@+id/departureDateTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dep: 2023-10-10 14:00"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/flightPriceTextView"
+            app:layout_constraintTop_toBottomOf="@+id/flightPriceTextView" />
+
+        <TextView
+            android:id="@+id/arrivalDateTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Arr: 2023-10-11 07:00"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/departureDateTextView"
+            app:layout_constraintTop_toBottomOf="@+id/departureDateTextView" />
+
+        <Button
+            android:id="@+id/websiteButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Check more"
+            app:layout_constraintBottom_toBottomOf="@+id/flightCompanyNameTextView"
+            app:layout_constraintStart_toStartOf="@+id/flightNameTextView"
+            app:layout_constraintTop_toBottomOf="@+id/companyLogo" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</LinearLayout>

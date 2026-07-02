@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/flights_container"
+    >
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/flightsContainer">
+
+    <AutoCompleteTextView
+        android:id="@+id/fromCityEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="From City"
+        app:layout_constraintEnd_toStartOf="@+id/gpsFrom"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ImageView
+        android:id="@+id/gpsFrom"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:onClick="onGpsFromClick"
+        android:src="@drawable/ic_gps"
+        app:layout_constraintBottom_toTopOf="@+id/departureDateEditText"
+        app:layout_constraintEnd_toStartOf="@+id/toCityEditText"
+        app:layout_constraintStart_toEndOf="@+id/fromCityEditText"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        tools:ignore="MissingConstraints" />
+
+    <AutoCompleteTextView
+        android:id="@+id/toCityEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="To City"
+        app:layout_constraintEnd_toStartOf="@+id/gpsTo"
+        app:layout_constraintStart_toEndOf="@+id/gpsFrom"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/gpsTo"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:onClick="onGpsToClick"
+        android:src="@drawable/ic_gps"
+        app:layout_constraintBottom_toTopOf="@+id/arrivalDateEditText"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/toCityEditText"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints" />
+
+    <EditText
+        android:id="@+id/adultsEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Adults"
+        android:inputType="number"
+        app:layout_constraintEnd_toStartOf="@+id/childrenEditText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/departureDateEditText" />
+
+    <EditText
+        android:id="@+id/departureDateEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:drawableStart="@drawable/ic_calendar"
+        android:drawablePadding="8dp"
+        android:focusable="false"
+        android:hint="Departure"
+        android:inputType="none"
+        app:layout_constraintEnd_toStartOf="@+id/arrivalDateEditText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/fromCityEditText" />
+
+    <EditText
+        android:id="@+id/arrivalDateEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:drawableStart="@drawable/ic_calendar"
+        android:drawablePadding="8dp"
+        android:focusable="false"
+        android:hint="Return"
+        android:inputType="none"
+        app:layout_constraintBottom_toBottomOf="@+id/departureDateEditText"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/departureDateEditText"
+        app:layout_constraintTop_toTopOf="@+id/departureDateEditText" />
+
+    <EditText
+        android:id="@+id/childrenEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Children"
+        android:inputType="number"
+        app:layout_constraintEnd_toStartOf="@+id/classSpinner"
+        app:layout_constraintStart_toEndOf="@+id/adultsEditText"
+        app:layout_constraintTop_toTopOf="@+id/adultsEditText" />
+
+    <Spinner
+        android:id="@+id/classSpinner"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:entries="@array/class_options"
+        android:hint="Class"
+        android:minHeight="45dp"
+        app:layout_constraintBottom_toBottomOf="@+id/childrenEditText"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/childrenEditText"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/flightRecyclerView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:padding="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/searchFlights"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/childrenEditText" />
+
+    <Button
+        android:id="@+id/searchFlights"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Search for flights"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <RelativeLayout
+        android:id="@+id/loadingContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#BE000000"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- ProgressBar -->
+        <ProgressBar
+            android:id="@+id/loadingProgressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:indeterminate="true"
+            android:progressTint="#FF6200EE" />
+
+    </RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

@@ -1,0 +1,98 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/companyLogo"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_marginStart="4dp"
+            android:minWidth="110dp"
+            android:minHeight="110dp"
+            android:src="@drawable/airline_logo"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <TextView
+            android:id="@+id/carDestinationTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:text="Ulica aufplatzwagen"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/carNameTextView"
+            app:layout_constraintTop_toBottomOf="@+id/carOriginTextView" />
+
+        <TextView
+            android:id="@+id/carNameTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:maxLines="1"
+            android:text="NAZWA AUTA "
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/companyLogo"
+            app:layout_constraintTop_toTopOf="@+id/companyLogo" />
+
+        <TextView
+            android:id="@+id/carOriginTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:text="Ulica łogromna"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/carNameTextView"
+            app:layout_constraintTop_toBottomOf="@+id/carNameTextView" />
+
+        <TextView
+            android:id="@+id/carPriceTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="21dp"
+            android:text="Price: 173 €"
+            android:textSize="18sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/carNameTextView"
+            app:layout_constraintTop_toBottomOf="@+id/carDestinationTextView" />
+
+        <TextView
+            android:id="@+id/carCompanyNameTextView"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:text="Norse Atlantic Airways"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="@+id/companyLogo"
+            app:layout_constraintStart_toStartOf="@+id/companyLogo"
+            app:layout_constraintTop_toBottomOf="@+id/companyLogo"
+            app:layout_constraintVertical_bias="0.5" />
+
+        <Button
+            android:id="@+id/websiteButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Check more"
+            app:layout_constraintBottom_toBottomOf="@+id/carCompanyNameTextView"
+            app:layout_constraintStart_toStartOf="@+id/carNameTextView"
+            app:layout_constraintTop_toBottomOf="@+id/companyLogo" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</LinearLayout>
